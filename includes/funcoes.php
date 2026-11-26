@@ -83,6 +83,7 @@ function icone_servico(string $nome): string
     if (strpos($n, 'tosa') !== false) { return '✂️'; }
     if (strpos($n, 'consulta') !== false) { return '🩺'; }
     if (strpos($n, 'vacin') !== false) { return '💉'; }
+    if (strpos($n, 'vir') !== false) { return '🤮'; }
     return '🐾';
 }
 
