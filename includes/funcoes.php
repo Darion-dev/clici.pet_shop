@@ -87,6 +87,16 @@ function icone_servico(string $nome): string
     return '🐾';
 }
 
+function icone_produtos(string $nome): string
+{
+    $p = strtolower($nome);
+    if (strpos($p, 'osso') !== false) { return '🦴'; }
+    if (strpos($p, 'shamploo') !== false) { return '🧪'; }
+    if (strpos($p, 'raio x') !== false) { return '🩻'; }
+    if (strpos($p, 'carrinho') !== false) { return '🚌'; }
+    if (strpos($p, 'boneco de borracha') !== false) { return '🦬'; }
+    return '🐾';
+}
 function data_br(?string $data, bool $com_hora = false): string
 {
     if (!$data) {
